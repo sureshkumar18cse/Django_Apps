@@ -1,0 +1,15 @@
+<html>
+<head>
+	<title> Grocery Details Entry Form </title>
+</head>
+<body>
+<h1> Grocery Details Entry Form </h1>
+<form action="GroceryDetails" method = "post">
+	<center>
+	{% csrf_token %}
+	{{grocery.as_p}}
+	</center>
+	<input type = "submit">
+</form>
+</body>
+</html>
