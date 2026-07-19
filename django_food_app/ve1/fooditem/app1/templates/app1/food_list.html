@@ -1,0 +1,21 @@
+<html>
+<head><title>Food List</title></head>
+<body>
+<h1>All Food Items</h1>
+<table border="1" cellpadding="5">
+<tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>vitamin present</th>
+</tr>
+{% for f in foods %}
+<tr>
+  <td>{{ f.Name }}</td>
+  <td>{{ f.Type }}</td>
+  <td>{{ f.vitaminpresent }}</td>
+</tr>
+{% endfor %}
+</table>
+<a href="http://127.0.0.1:8000/">Add New Food item</a>
+</body>
+</html>

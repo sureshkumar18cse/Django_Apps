@@ -1,0 +1,13 @@
+<html>
+<head><title>Food Item Entry</title></head>
+<body>
+<h1>Enter Food Item Details</h1>
+<form action="addFoodDetails" method="post">
+    {% csrf_token %}
+    <center>
+        {{ food.as_p }}
+    </center>
+    <input type="submit" value="Add Food Item">
+</form>
+</body>
+</html>

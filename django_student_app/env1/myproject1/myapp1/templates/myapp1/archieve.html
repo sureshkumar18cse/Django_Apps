@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head><title>All Students</title></head>
+<body>
+    <h2>All Student Results (Descending by Total)</h2>
+    <table border="1">
+        <tr>
+            <th>Register No</th>
+            <th>Name</th>
+            <th>M1</th>
+            <th>M2</th>
+            <th>M3</th>
+            <th>Total</th>
+            <th>Average</th>
+            <th>Result</th>
+        </tr>
+        {% for s in students %}
+        <tr>
+            <td>{{ s.register_no }}</td>
+            <td>{{ s.name }}</td>
+            <td>{{ s.m1 }}</td>
+            <td>{{ s.m2 }}</td>
+            <td>{{ s.m3 }}</td>
+            <td>{{ s.total }}</td>
+            <td>{{ s.average }}</td>
+            <td>{{ s.result }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <a href="{% url 'index' %}">Home</a>
+</body>
+</html>

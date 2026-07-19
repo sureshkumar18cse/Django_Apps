@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Searched Plant Details</title>
+</head>
+<body>
+    
+    <!--<table border="1" cellpadding="5" cellspacing="0"> -->
+        <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Price (₹)</th>
+            <th>Benefit</th>
+            <th>Actions</th>
+        </tr>
+        <tr>
+            <td>{{ plant.plant_name }}</td>
+            <td>{{ plant.plant_type }}</td>
+            <td>{{ plant.plant_price }}</td>
+            <td>{{ plant.plant_benefit }}</td>
+            <td>
+                <!--
+                <a href="{% url 'update_plant' plant.id %}">Edit</a>  
+                -->
+                <a href="http://127.0.0.1:8000/update/{{ plant.id }}">Edit</a>
+            </td>
+        </tr>
+        
+    </table>
+</body>
+</html>

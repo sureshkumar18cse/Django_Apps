@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result</title>
+</head>
+<body>
+    <h2>Student Details</h2>
+
+    <p><strong>Register No:</strong> {{ student.register_no }}</p>
+    <p><strong>Name:</strong> {{ student.name }}</p>
+    <p><strong>Mark 1:</strong> {{ student.m1 }}</p>
+    <p><strong>Mark 2:</strong> {{ student.m2 }}</p>
+    <p><strong>Mark 3:</strong> {{ student.m3 }}</p>
+    <p><strong>Total:</strong> {{ student.total }}</p>
+    <p><strong>Average:</strong> {{ student.average }}</p>
+    <p><strong>Result:</strong> {{ student.result }}</p>
+
+    <a href="{% url 'stud_post' %}">Add Another Student</a>
+</body>
+</html>
